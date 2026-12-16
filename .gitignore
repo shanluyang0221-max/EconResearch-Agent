@@ -1,0 +1,23 @@
+# Generated research materials stay local by default.
+__pycache__/
+.venv/
+.ruff_cache/
+*.py[cod]
+.env*
+*.log
+*.dta
+*.csv
+*.xlsx
+*.pdf
+*.jsonl
+*.json
+/demo*/
+/ERA_demo*/
+/private/
+/runs/
+/events/
+/inputs/
+/drafts/
+**/恢复卡.md
+.DS_Store
+
