@@ -1,0 +1,6 @@
+interface:
+  display_name: "ERA 经济学科研助手"
+  short_description: "恢复实证项目、评估政策选题和数据可得性、核查回归与采购候选"
+  default_prompt: "请用 $econ-research-assistant 恢复我的经济学研究项目，先核对证据，再推进下一步。"
+policy:
+  allow_implicit_invocation: true
